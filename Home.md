@@ -1,0 +1,6 @@
+Welcome to the aoc2020 wiki!
+Friends
+https://github.com/ZeldaZach/AdventOfCode2020/issues
+https://github.com/ekimekim/advent-2020
+https://github.com/Roberttmoon/AdventOfCode2020
+https://github.com/mithodin/adventOfCode2020
