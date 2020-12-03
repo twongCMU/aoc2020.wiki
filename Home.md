@@ -7,3 +7,4 @@ Friends
    * https://github.com/Roberttmoon/AdventOfCode2020
    * https://github.com/mithodin/adventOfCode2020
    * https://github.com/HeNine/aoc2020
+   * https://github.com/chrusher/advent_of_code
