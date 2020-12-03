@@ -6,3 +6,4 @@ Friends
    * https://github.com/ekimekim/advent-2020
    * https://github.com/Roberttmoon/AdventOfCode2020
    * https://github.com/mithodin/adventOfCode2020
+   * https://github.com/HeNine/aoc2020
