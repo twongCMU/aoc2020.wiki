@@ -8,3 +8,4 @@ Friends
    * https://github.com/mithodin/adventOfCode2020
    * https://github.com/HeNine/aoc2020
    * https://github.com/chrusher/advent_of_code
+   * https://github.com/ElementalAlchemist/advent-of-code-2020
