@@ -9,3 +9,4 @@ Friends
    * https://github.com/HeNine/aoc2020
    * https://github.com/chrusher/advent_of_code
    * https://github.com/ElementalAlchemist/advent-of-code-2020
+   * https://gitlab.com/lunik1/advent_2020/-/tree/master
